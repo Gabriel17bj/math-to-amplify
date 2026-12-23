@@ -1,0 +1,11 @@
+{
+  "name": "math-to-amplify",
+  "owner": { "name": "Gabriel17bj" },
+  "plugins": [
+    {
+      "name": "math-to-amplify",
+      "source": "./",
+      "description": "수학 교과서·학습지 PDF나 문제 사진을 Amplify Classroom(구 데스모스) 활동으로 만들어 주는 스킬"
+    }
+  ]
+}

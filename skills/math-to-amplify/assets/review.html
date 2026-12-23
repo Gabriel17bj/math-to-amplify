@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__ — 검토와 복사</title>
+<script>__KATEX__</script>
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--ink:#1b2733;--sub:#5a6877;--line:#d7dee5;--key:#0b6e63;--soft:#e3f1ef;--warn:#8a4b00;--warnbg:#fff3df}
+math{font-size:1.08em}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.top{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.top>div{max-width:1080px;margin:auto;padding:12px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.top h1{font-size:18px;margin:0;flex:1 1 280px;line-height:1.4}
+.count{color:var(--sub);font-variant-numeric:tabular-nums}
+button{font:inherit;font-weight:600;border-radius:8px;border:1px solid var(--key);background:var(--key);color:#fff;padding:9px 16px;cursor:pointer}
+button.second{background:var(--card);color:var(--key)}
+button:focus-visible{outline:3px solid #f0a32b;outline-offset:2px}
+main{max-width:1080px;margin:auto;padding:24px 20px 80px}
+.how{background:var(--soft);border-radius:12px;padding:16px 20px;margin-bottom:16px}
+.how h2,.key h2{font-size:17px;margin:0 0 6px}
+.how ol{margin:0;padding-left:22px}
+kbd{font:inherit;font-weight:600;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:#fff}
+.alert{background:var(--warnbg);color:var(--warn);border-radius:12px;padding:12px 20px;margin-bottom:16px}
+.alert ul{margin:4px 0 0;padding-left:20px}
+.scr{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 20px;scroll-margin-top:90px}
+.scr.done{border-color:var(--key)}
+.scr>header{display:flex;gap:12px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line)}
+.scr h2{font-size:16px;margin:0;flex:1}
+.n{color:var(--sub);font-variant-numeric:tabular-nums;min-width:1.6em}
+.cols{display:grid;gap:24px;padding:18px 20px}
+.cols.two{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+@media(max-width:760px){.cols.two{grid-template-columns:minmax(0,1fr)}}
+.c{margin:0 0 12px}.c p,.tips p,td p,.live p{margin:0 0 2px;min-height:.8em}
+.field{border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--sub);background:#fafbfc}
+.live{border:1px dashed var(--key);border-radius:8px;padding:8px 12px;color:var(--key);background:#f8fcfb}
+.opt{border:1px solid var(--line);border-radius:8px;padding:6px 12px;margin-bottom:6px}
+.opt.right{border-color:var(--key);background:var(--soft)}
+.graph{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:#fafbfc}
+.graph b{display:block}
+.graph ul{margin:4px 0 8px;padding-left:20px}
+.tips{border-top:1px solid var(--line);padding:10px 20px 14px;color:#33414f;font-size:15px}
+.tips summary{cursor:pointer;color:var(--sub)}
+.todo{background:var(--warnbg);color:var(--warn);padding:12px 20px}
+.todo img{max-width:min(420px,100%);display:block;margin-top:8px;background:#fff}
+.key{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.key div{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 10px 8px 0}
+th:first-child,td:first-child{white-space:nowrap}
+@media print{.top{position:static}button,.how{display:none}.scr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="top"><div>
+  <h1 id="title"></h1><span class="count" id="count" aria-live="polite"></span>
+  <button id="next"></button>
+</div></div>
+<main>
+  <section class="how"><h2>Amplify에 넣는 법 (크롬·엣지)</h2>
+  <ol>
+    <li><a href="https://classroom.amplify.com/" target="_blank" rel="noopener">Amplify Classroom</a>에 로그인해 새 액티비티를 만들고, 편집 화면을 다른 탭에 열어 둡니다.</li>
+    <li>이 페이지에서 <b>[화면 복사]</b>를 누릅니다.</li>
+    <li>편집 화면에서 <b>마지막 화면의 작은 그림(썸네일)을 한 번 클릭</b>한 뒤 <kbd>Ctrl</kbd>+<kbd>V</kbd>(맥은 <kbd>⌘</kbd>+<kbd>V</kbd>)를 누릅니다. 그 뒤에 화면이 들어갑니다.</li>
+    <li>끝까지 되풀이한 다음 [미리보기]로 풀어 보고 발행합니다.</li>
+  </ol></section>
+  <section class="alert" id="alert" hidden><b>확인이 필요한 곳</b><ul></ul></section>
+  <div id="list"></div>
+  <section class="key" id="key"><h2>정답표 (교사용)</h2><div><table><thead><tr><th>문항</th><th>정답</th><th>풀이</th><th>출처</th></tr></thead><tbody></tbody></table></div></section>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = (t, c, ...k) => { const e = document.createElement(t); if (c) e.className = c; e.append(...k.filter(x => x != null)); return e; };
+function rich(s) {            // `LaTeX`, **굵게**
+  const f = document.createDocumentFragment();
+  for (const line of String(s || '').split('\n')) {
+    const p = $('p');
+    for (const x of line.split(/(`[^`]+`|\*\*[^*]+\*\*)/)) {
+      if (x[0] === '`') { const m = $('span'); try { katex.render(x.slice(1, -1), m, {strict: false, output: 'mathml'}); } catch (e) { m.textContent = x.slice(1, -1); } p.append(m); }
+      else if (x.startsWith('**')) p.append($('b', '', x.slice(2, -2)));
+      else p.append(x);
+    }
+    f.append(p);
+  }
+  return f;
+}
+function comp(v) {
+  const box = $('div', 'c');
+  if (v.k === 'note') { if (v.role) { const r = $('div', 'live'); r.append(rich(v.role)); box.append(r); } else box.append(rich(v.text)); }
+  if (v.k === 'text') box.append($('div', 'field', '✍️ 글로 답하기' + (v.peer ? ' · 제출하면 친구 답이 보임' : '')));
+  if (v.k === 'math') box.append($('div', 'field', '🔢 수식으로 답하기 · 자동 채점'));
+  if (v.k === 'sketch') box.append($('div', 'field', '✏️ 손으로 풀이 쓰기'));
+  if (v.k === 'choice') v.items.forEach((t, i) => box.append($('div', 'opt' + (i === v.right ? ' right' : ''), t + (i === v.right ? '  (정답)' : ''))));
+  if (v.k === 'image') { const m = $('img'); m.src = v.url; m.alt = v.alt; m.style.maxWidth = '100%'; box.append(m); }
+  if (v.k === 'graph') {
+    const g = $('div', 'graph');
+    const part = (h, a, tex) => { if (!a || !a.length) return; const u = $('ul'); a.forEach(x => { const l = $('li'); l.append(tex ? rich('`' + x + '`') : x.replace(/\$\{[^}]*\}+/g, '○')); u.append(l); }); g.append($('b', '', h), u); };
+    part('📈 조작 그래프 — 학생이 끌어서 바꾸는 값', v.sliders); part('그래프에 그려지는 것', v.draw, true); part('함께 보이는 값', v.info);
+    g.append('실제 모양은 Amplify에 붙여 넣은 뒤 보입니다.'); box.append(g);
+  }
+  return box;
+}
+// 편집기가 화면 복사에 쓰는 형식 그대로 클립보드에 넣는다
+const store = 'copied:' + D.title; let done = new Set();
+try { done = new Set(JSON.parse(localStorage.getItem(store) || '[]')); } catch (e) {}
+function copy(i) {
+  let ok = false;
+  const h = e => { e.clipboardData.setData('vnd.desmos.ab.screen', D.screens[i].copy); e.clipboardData.setData('text/plain', D.screens[i].title); e.preventDefault(); e.stopImmediatePropagation(); ok = true; };
+  document.addEventListener('copy', h, true); document.execCommand('copy'); document.removeEventListener('copy', h, true);
+  if (!ok) { alert('복사하지 못했습니다. 크롬이나 엣지에서 이 파일을 열어 주세요.'); return; }
+  done.add(i); try { localStorage.setItem(store, JSON.stringify([...done])); } catch (e) {}
+  paint(i);
+}
+const cards = [], btns = [];
+D.screens.forEach((s, i) => {
+  const b = $('button', 'second', '화면 복사'); b.onclick = () => copy(i); btns.push(b);
+  const card = $('section', 'scr'); card.append($('header', '', $('span', 'n', String(i + 1)), $('h2', '', s.title), b));
+  if (s.todo) { const t = $('div', 'todo', $('b', '', '그림을 직접 넣어 주세요. '), '붙여 넣은 뒤 이 화면에서 [미디어]를 눌러 넣습니다: ' + s.todo.alt + (s.todo.where ? ' (' + s.todo.where + ')' : '')); if (s.todo.src) { const m = $('img'); m.src = s.todo.src; m.alt = s.todo.alt; t.append(m); } card.append(t); }
+  const cols = $('div', 'cols' + (s.right.length ? ' two' : ''), $('div', '', ...s.left.map(comp)));
+  if (s.right.length) cols.append($('div', '', ...s.right.map(comp)));
+  card.append(cols);
+  const T = [['teacher-moves', '교사 참고'], ['sample-responses', '예시 답변']].filter(([k]) => s.tips[k]);
+  if (T.length) { const d = $('details', 'tips', $('summary', '', '교사용 팁 (학생에게 안 보임)')); T.forEach(([k, n]) => { d.append($('b', '', n)); d.append(rich(s.tips[k])); }); card.append(d); }
+  cards.push(card); document.getElementById('list').append(card);
+});
+function paint(last) {
+  cards.forEach((c, i) => { c.classList.toggle('done', done.has(i)); btns[i].textContent = done.has(i) ? '✓ 복사함 · 다시' : '화면 복사'; });
+  document.getElementById('count').textContent = `${done.size} / ${cards.length} 복사`;
+  const n = cards.findIndex((_, i) => !done.has(i)), b = document.getElementById('next');
+  b.textContent = n < 0 ? '처음부터 다시' : `${n + 1}번 화면 복사`;
+  b.onclick = () => { if (n < 0) { done.clear(); try { localStorage.removeItem(store); } catch (e) {} paint(); } else { copy(n); cards[n].scrollIntoView({block: 'start'}); } };
+}
+document.getElementById('title').textContent = D.title;
+if (D.warn.length) { const a = document.getElementById('alert'); a.hidden = false; D.warn.forEach(w => a.querySelector('ul').append($('li', '', w))); }
+D.key.forEach(r => { const tr = $('tr'); r.forEach((x, i) => { const td = $('td'); td.append(i ? rich(x) : x); tr.append(td); }); document.querySelector('#key tbody').append(tr); });
+if (!D.key.length) document.getElementById('key').hidden = true;
+paint();
+</script>
+</body>
+</html>
