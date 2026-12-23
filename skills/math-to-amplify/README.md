@@ -25,4 +25,8 @@
 ## 설치
 `.skill` 파일을 Claude의 스킬 설정 화면에서 올립니다. 파일 만들기(코드 실행) 기능이 켜져 있어야 합니다. 학교·기관 계정은 관리자가 막아 두었을 수 있습니다.
 
-라이선스와 출처는 `NOTICE.md`에 있습니다.
+## 만든 사람과 원작자
+- 만든 사람: Gabriel Math
+- 참고한 스킬의 원작자: **violindrumplay-oss** 님, amplify-activities-skill (MIT) — https://github.com/violindrumplay-oss/amplify-activities-skill
+
+나눌 때는 원작자 표시와 `LICENSE`, `NOTICE.md`를 함께 남겨 주세요.

@@ -1,8 +1,10 @@
 {
   "name": "math-to-amplify",
-  "description": "수학 교과서·학습지 PDF나 문제 사진을 Amplify Classroom(구 데스모스) 활동으로 만들어 주는 스킬",
-  "version": "1.0.0",
-  "author": { "name": "Gabriel17bj" },
+  "description": "수학 교과서·학습지 PDF나 문제 사진을 Amplify Classroom(구 데스모스) 활동으로 만들어 주는 스킬. violindrumplay-oss 님의 amplify-activities-skill(MIT)을 참고해 만듦",
+  "version": "1.0.1",
+  "author": {
+    "name": "Gabriel Math"
+  },
   "repository": "https://github.com/Gabriel17bj/math-to-amplify",
   "license": "MIT"
 }

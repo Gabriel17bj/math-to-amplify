@@ -62,3 +62,6 @@ python3 <스킬 폴더>/scripts/build_activity.py activity.json --out 결과
 2. `references/design.md` 끝의 점검표로 본다. 문제는 모두 다시 풀어 채점 조건과 견준다.
 3. 화면 번호·문제점·고친 문장을 표로 보인다. 정답 오류를 맨 위에 둔다.
 4. 고칠 화면만 `activity.json`으로 다시 만들어 준다(`"prefix"`를 주면 이름이 겹치지 않는다). 사용자가 손으로 고친 다른 화면은 건드리지 않는다.
+
+---
+만든 사람: Gabriel Math. 참고한 스킬의 원작자: violindrumplay-oss, amplify-activities-skill(MIT, https://github.com/violindrumplay-oss/amplify-activities-skill). 이 스킬을 고치거나 다시 묶을 때 이 줄과 `LICENSE`, `NOTICE.md`를 남긴다.

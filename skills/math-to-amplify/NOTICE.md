@@ -1,8 +1,10 @@
 # 출처와 라이선스
 
+만든 사람: Gabriel Math
+
 이 스킬은 아래 두 작업의 일부를 고쳐 담았습니다. 나눌 때 이 파일을 함께 두어 주세요.
 
-## 1. amplify-activities (violindrumplay-oss)
+## 1. amplify-activities-skill — 원작자 violindrumplay-oss
 화면 JSON의 꼴, 채점·피드백 CL 패턴, 그래프 조작 패널, 화면 붙여넣기 방법을 가져와 고쳤습니다.
 https://github.com/violindrumplay-oss/amplify-activities-skill
 

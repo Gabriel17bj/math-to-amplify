@@ -4,6 +4,10 @@
 
 자료를 Claude에 올리고 "이 자료로 Amplify 활동 만들어 줘"라고 말하면, 끌어서 움직이는 그래프와 자동 채점이 들어간 수업 활동을 만들어 주는 [Claude 스킬](https://support.claude.com/)입니다. 코드나 Computation Layer(CL)를 몰라도 쓸 수 있습니다.
 
+> **만든 사람:** Gabriel Math
+> **참고한 스킬과 원작자:** [amplify-activities-skill](https://github.com/violindrumplay-oss/amplify-activities-skill) — **violindrumplay-oss** 님 (MIT 라이선스)
+> 이 스킬은 위 스킬의 화면 형식, 채점 패턴, 그래프 조작 패널 등을 가져와 고쳐 만들었습니다. 공개해 주신 원작자께 감사드립니다.
+
 ![학생 화면: 점을 끌어 조건을 맞추고 문제를 풀면 풀이가 나온다](docs/images/mission.jpg)
 
 *조건부확률 개념을 설명한 사진 한 장으로 만든 14화면 활동의 한 장면입니다.*
@@ -129,10 +133,14 @@ python3 scripts/build_activity.py assets/example-probability.json --out 결과
 
 ## 출처와 라이선스
 
-[MIT 라이선스](LICENSE)입니다. 자유롭게 쓰고, 고치고, 나눌 수 있습니다. 저작권 문구와 `NOTICE.md`는 함께 남겨 주세요.
+| 구분 | 이름 | 가져온 것 | 라이선스 |
+|---|---|---|---|
+| 만든 사람 | Gabriel Math | 이 스킬 | [MIT](LICENSE) |
+| 참고한 스킬의 원작자 | **violindrumplay-oss** · [amplify-activities-skill](https://github.com/violindrumplay-oss/amplify-activities-skill) | 화면 JSON 형식, 채점·피드백 CL 패턴, 그래프 조작 패널, 화면 붙여넣기 방법 | MIT |
+| 수식 표시 | [KaTeX](https://katex.org/) (Khan Academy와 기여자들) | `katex.min.js` | MIT |
 
-화면 형식, 채점 패턴, 그래프 조작 패널의 일부는 violindrumplay-oss 님의 [amplify-activities-skill](https://github.com/violindrumplay-oss/amplify-activities-skill)(MIT)에서 가져와 고쳤습니다. 방탈출, 폴리그래프, 대량 제작 같은 더 넓은 기능은 그 스킬을 보세요. 수식 표시에는 [KaTeX](https://katex.org/)(MIT)를 씁니다. 자세한 내용은 [NOTICE.md](skills/math-to-amplify/NOTICE.md)에 있습니다.
+자유롭게 쓰고, 고치고, 나눌 수 있습니다. 나눌 때는 **원작자 표시와 저작권 문구(`LICENSE`, `NOTICE.md`)를 꼭 함께 남겨 주세요.** 방탈출, 폴리그래프, 대량 제작 같은 더 넓은 기능은 원작자의 스킬을 보세요. 자세한 내용은 [NOTICE.md](skills/math-to-amplify/NOTICE.md)에 있습니다.
 
 ---
 
-**English:** A Claude skill that turns math textbook pages, worksheets, or photos into Amplify Classroom (formerly Desmos Classroom) activities with draggable graphs, hints, and auto-grading. It outputs a review page with per-screen copy buttons for pasting into the Activity Builder. Instructions and generated activities are in Korean. Unofficial; not affiliated with Amplify, Desmos, or Anthropic.
+**English:** By Gabriel Math, adapted in part from [amplify-activities-skill](https://github.com/violindrumplay-oss/amplify-activities-skill) by violindrumplay-oss (MIT). A Claude skill that turns math textbook pages, worksheets, or photos into Amplify Classroom (formerly Desmos Classroom) activities with draggable graphs, hints, and auto-grading. It outputs a review page with per-screen copy buttons for pasting into the Activity Builder. Instructions and generated activities are in Korean. Unofficial; not affiliated with Amplify, Desmos, or Anthropic.
