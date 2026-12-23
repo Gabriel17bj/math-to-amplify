@@ -5,7 +5,9 @@
 자료를 Claude에 올리고 "이 자료로 Amplify 활동 만들어 줘"라고 말하면, 끌어서 움직이는 그래프와 자동 채점이 들어간 수업 활동을 만들어 주는 [Claude 스킬](https://support.claude.com/)입니다. 코드나 Computation Layer(CL)를 몰라도 쓸 수 있습니다.
 
 > **만든 사람:** Gabriel Math
+>
 > **참고한 스킬과 원작자:** [amplify-activities-skill](https://github.com/violindrumplay-oss/amplify-activities-skill) — **violindrumplay-oss** 님 (MIT 라이선스)
+>
 > 이 스킬은 위 스킬의 화면 형식, 채점 패턴, 그래프 조작 패널 등을 가져와 고쳐 만들었습니다. 공개해 주신 원작자께 감사드립니다.
 
 ![학생 화면: 점을 끌어 조건을 맞추고 문제를 풀면 풀이가 나온다](docs/images/mission.jpg)
